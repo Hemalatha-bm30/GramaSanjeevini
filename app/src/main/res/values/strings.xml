@@ -98,4 +98,5 @@
     <string name="view_details_arrow">View Details →</string>
     <string name="found_stores_format">Found %1$d stores</string>
     <string name="search_failed">Search failed. Please try again.</string>
+    <string name="showing_results_nearby">Showing results nearby</string>
 </resources>
