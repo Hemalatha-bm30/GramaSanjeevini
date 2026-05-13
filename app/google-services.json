@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "65061894843",
+    "project_id": "gramasanjeevini-1458a",
+    "storage_bucket": "gramasanjeevini-1458a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:65061894843:android:b74f00106aceb139ea079e",
+        "android_client_info": {
+          "package_name": "com.grama.sanjeevini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE040eXEl4eIlMPq61kiTzscPRofvd5X0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

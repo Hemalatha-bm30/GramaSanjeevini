@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Teal Health Systems Palette -->
+    <color name="primary">#00685F</color>
+    <color name="primary_ocean_teal">#0D9488</color>
+    <color name="primary_variant">#005049</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="background">#F5FAF8</color>
+    <color name="surface">#F5FAF8</color>
+    <color name="on_surface">#171D1C</color>
+    <color name="on_surface_variant">#3D4947</color>
+    <color name="secondary">#3B665F</color>
+    <color name="secondary_container">#BDECE2</color>
+    <color name="on_secondary_container">#416C65</color>
+    <color name="soft_mint">#EBF5F3</color>
+    <color name="input_background">#EBF5F3</color>
+    <color name="glass_white">#D9FFFFFF</color>
+
+    <color name="tertiary">#924628</color>
+    <color name="tertiary_container">#B05E3D</color>
+    <color name="on_tertiary_container">#FFFFFF</color>
+
+    <color name="error">#BA1A1A</color>
+    <color name="outline">#6D7A77</color>
+    <color name="outline_variant">#BCC9C6</color>
+
+    <!-- Essential / Legacy Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="emergency_red">#D32F2F</color>
+    <color name="text_secondary">#546E7A</color>
+</resources>

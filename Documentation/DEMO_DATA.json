@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Insulin",
+    "genericName": "Insulin Human",
+    "shopName": "Village A Pharmacy",
+    "distanceInfo": "2km",
+    "isEmergency": true,
+    "inStock": true,
+    "quantity": 15,
+    "price": 150.0
+  },
+  {
+    "name": "Dolo 650",
+    "genericName": "Paracetamol",
+    "shopName": "Grama Medicals",
+    "distanceInfo": "1km",
+    "isEmergency": false,
+    "inStock": true,
+    "quantity": 250,
+    "price": 30.0
+  }
+]

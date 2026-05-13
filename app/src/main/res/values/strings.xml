@@ -1,0 +1,101 @@
+<resources>
+    <string name="app_name">Grama-Sanjeevini</string>
+    <string name="splash_app_name">GramaSanjeevini</string>
+    <string name="splash_tagline">Smart Rural Healthcare Assistant</string>
+    <string name="search_hint">Search for Medicine (e.g. Paracetamol)</string>
+    <string name="life_saving_header">Life Saving Drugs Nearby</string>
+    <string name="all_results_header">All Results</string>
+    <string name="emergency_btn">Emergency</string>
+    <string name="medicine_search_desc">Search icon</string>
+    <string name="pharmacist_login">Pharmacist Login</string>
+    <string name="login_title">Pharmacist Login</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_btn">Login</string>
+    <string name="pharmacist_portal">Pharmacist Portal</string>
+    <string name="expiry_alerts_title">Expiry Alerts</string>
+    <string name="expiry_alerts_desc">3 medicines are expiring within 30 days. Consider selling them at a discount.</string>
+    <string name="view_details">View Details</string>
+    <string name="your_inventory">Your Inventory</string>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="medicine_name_hint">Medicine Name</string>
+    <string name="quantity_hint">Quantity</string>
+    <string name="expiry_date_hint">Expiry Date (DD/MM/YYYY)</string>
+    <string name="is_life_saving">Is Life Saving Drug?</string>
+    <string name="save_stock">Save Stock</string>
+    <string name="add_update_title">Add/Update Medicine</string>
+
+    <string name="medicine_image_desc">Medicine Image</string>
+    <string name="found_at_label">Found at:</string>
+    <string name="about_medicine_label">About this medicine</string>
+    <string name="call_pharmacist_btn">Call Pharmacist</string>
+    <string name="get_directions_btn">Get Directions</string>
+    <string name="available">Available</string>
+    <string name="mock_description">Standard pain reliever and fever reducer. This store has verified stock as of 2 hours ago.</string>
+
+    <string name="chip_2km">Within 2km</string>
+    <string name="chip_5km">Within 5km</string>
+    <string name="chip_10km">Within 10km</string>
+    <string name="no_results">No medicines found nearby.</string>
+
+    <string name="apply_discount">Apply Discount</string>
+    <string name="remove_btn">Remove</string>
+
+    <string name="welcome_subtitle">Rural Pharmacy Network</string>
+    <string name="find_medicine_btn">Find Medicine</string>
+    <string name="logo_desc">Grama Sanjeevini Logo</string>
+    <string name="villager_icon_desc">Search for medicine icon</string>
+    <string name="pharmacist_icon_desc">Pharmacist login icon</string>
+
+    <string name="reg_title">Join the Network</string>
+    <string name="reg_subtitle">Register your medical store</string>
+    <string name="reg_pharmacist_name">Pharmacist Name</string>
+    <string name="reg_shop_name">Shop Name</string>
+    <string name="reg_location">Village / Location</string>
+    <string name="reg_btn">Create Account</string>
+    <string name="no_account_text">Don\'t have an account? Register here</string>
+
+    <!-- New Login Screen Strings -->
+    <string name="welcome_back">Welcome back</string>
+    <string name="healthcare_network_subtitle">Your healthcare network is here for you.</string>
+    <string name="id_or_phone_label">Healthcare ID or Phone Number</string>
+    <string name="credentials_hint">Enter your credentials</string>
+    <string name="password_label">Password</string>
+    <string name="password_dots_hint">........</string>
+    <string name="login_arrow_btn">Login  →</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="request_otp">Request OTP</string>
+    <string name="new_user_register_link">New User? Register here</string>
+    <string name="secure_access">SECURE ACCESS</string>
+    <string name="biometric_label">Biometric</string>
+    <string name="scan_qr_label">Scan QR</string>
+    <string name="pharmacy_interior_desc">Pharmacy Interior</string>
+    <string name="biometric_desc">Biometric icon</string>
+    <string name="scan_qr_desc">Scan QR icon</string>
+
+    <!-- Status Strings -->
+    <string name="saving_status">Saving...</string>
+    <string name="fields_error">Please fill all fields</string>
+    <string name="success_save">Medicine Added to Network!</string>
+
+    <!-- Pharmacist Dashboard Strings -->
+    <string name="pharmacist_dashboard_subtitle">Pharmacist Portal • Sri Rama Medicals</string>
+    <string name="manage_inventory">Manage Inventory</string>
+    <string name="search_medicines_hint">Search medicines in your store...</string>
+    <string name="emergency_stock">Emergency\nStock</string>
+    <string name="critical_items">Critical Items</string>
+    <string name="new_arrival">New Arrival</string>
+    <string name="critical_alerts">Critical Alerts</string>
+    <string name="expiry_alerts_subtitle">3 medicines expiring this month</string>
+    <string name="recent_inventory">Recent Inventory</string>
+
+    <!-- Search Screen Strings -->
+    <string name="find_medicine">Find Medicine</string>
+    <string name="back">Back</string>
+    <string name="voice_search">Voice Search</string>
+    <string name="in_stock">● In Stock</string>
+    <string name="out_of_stock">● Out of Stock</string>
+    <string name="view_details_arrow">View Details →</string>
+    <string name="found_stores_format">Found %1$d stores</string>
+    <string name="search_failed">Search failed. Please try again.</string>
+</resources>
